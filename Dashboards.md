@@ -5,3 +5,8 @@
 ### ## **Dashboard 2. Mortality**
 ### Source: Mortality.org CSV, Power Query, Power Pivot, DAX, Power BI
 ![Mortality 2010 - 2023 cz2](https://github.com/MarcinHemoroid/dataanalyst/assets/117445070/d4c759e5-fbfe-4b80-a200-cff99205d9a1)
+
+---
+### ## **Dashboard 3. Sprzedaz i cel wg regionow**
+### Source: skuteczneraporty.pl, Data model, Excel, Power Query, Power Pivot, DAX, Power BI
+![sprzedaz i cel wg regionow](https://github.com/MarcinHemoroid/dataanalyst/assets/117445070/1ccac4e1-1c74-44b0-b63a-fa83e5b891a2)
