@@ -12,11 +12,11 @@
 ![sprzedaz i cel wg regionow](https://github.com/MarcinHemoroid/dataanalyst/assets/117445070/1ccac4e1-1c74-44b0-b63a-fa83e5b891a2)
 
 ---
-### ## **Dashboard 3a. Sprzedaz i cel wg regionow - przejście do regionu**
+### ## **Dashboard 3a. Sprzedaż i cel wg regionow - przejście do regionu**
 ##### Source: skuteczneraporty.pl, Data model, Excel, Power Query, Power Pivot, DAX, Power BI
 ![sprzedaz i cel wg regionow 2](https://github.com/MarcinHemoroid/dataanalyst/assets/117445070/c3986400-a15c-4f3d-b4fa-69fd0c3f5600)
 
 ---
-### ## **Dashboard 3b. Sprzedaz i cel wg regionow - przejście do produktu**
+### ## **Dashboard 3b. Sprzedaż i cel wg regionow - przejście do szczegółów produktu**
 ##### Source: skuteczneraporty.pl, Data model, Excel, Power Query, Power Pivot, DAX, Power BI
 ![sprzedaz i cel wg regionow 3](https://github.com/MarcinHemoroid/dataanalyst/assets/117445070/6da6b37a-3926-435e-9770-1cd6aafceeb3)
